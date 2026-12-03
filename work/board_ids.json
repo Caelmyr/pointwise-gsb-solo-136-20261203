@@ -1,0 +1,128 @@
+{
+  "board_id": "89517feb34b9425b",
+  "sources": {
+    "cross-columns-target.png": "d05895e4e2374446",
+    "cross-columns-capture.png": "d6184008410f46d7",
+    "cross-rows-target.png": "008122999a10483b",
+    "cross-rows-capture.png": "033bcbc69d8c4d0e"
+  },
+  "edge_readings": {
+    "columns": "121713f787774b33",
+    "rows": "7c326d54de044610"
+  },
+  "fields": {
+    "columns": {
+      "x": 38,
+      "y": 12,
+      "w": 36,
+      "h": 72
+    },
+    "rows": {
+      "x": 20,
+      "y": 30,
+      "w": 72,
+      "h": 36
+    }
+  },
+  "returns": {
+    "R51": {
+      "rising-source": "1f76631733564626",
+      "rising-test": "43ac2eb1ce2f4c54",
+      "rising-blank": "ada676d8adc449ca",
+      "falling-source": "5380878bfe80494b",
+      "falling-test": "27454fff13774f4b",
+      "falling-blank": "f5c2fba2fb5b483b"
+    },
+    "R52": {
+      "rising-source": "5ee2d22def1a4e55",
+      "rising-test": "8bf8fa82109e4901",
+      "rising-blank": "c7099ee80d404a8b",
+      "falling-source": "b878fdcc68e9432f",
+      "falling-test": "c8b6d5aac982480c",
+      "falling-blank": "78daa5c780d64d02"
+    },
+    "R53": {
+      "rising-source": "7c427c5000504937",
+      "rising-test": "4f306084470a4ef0",
+      "rising-blank": "3aa23f50c03641ae",
+      "falling-source": "40a7d3e8ce7f4e6b",
+      "falling-test": "e47a0ba45193449e",
+      "falling-blank": "7e04a470a7174223"
+    },
+    "R54": {
+      "rising-source": "7c6f266648434237",
+      "rising-test": "6f7c1c8b37834979",
+      "rising-blank": "a93fc28b053a4d08",
+      "falling-source": "a3d0b1fa7fbd4e1c",
+      "falling-test": "a796d31ee26f4cbc",
+      "falling-blank": "2deb412f6e844f47"
+    }
+  },
+  "recheck_readings": [
+    {
+      "return": "R51",
+      "direction": "rising",
+      "reading_id": "bb858794d73f45cc",
+      "verdict": "签收 accept",
+      "support": 1.0,
+      "ratio": 1.0
+    },
+    {
+      "return": "R51",
+      "direction": "falling",
+      "reading_id": "dd8dc126eb1c4e17",
+      "verdict": "退 reject",
+      "support": 1.0,
+      "ratio": -0.0
+    },
+    {
+      "return": "R52",
+      "direction": "rising",
+      "reading_id": "3aad5a2795f24f40",
+      "verdict": "退 reject",
+      "support": 1.0,
+      "ratio": 0.0
+    },
+    {
+      "return": "R52",
+      "direction": "falling",
+      "reading_id": "654234a1804e4dce",
+      "verdict": "签收 accept",
+      "support": 1.0,
+      "ratio": 1.0
+    },
+    {
+      "return": "R53",
+      "direction": "rising",
+      "reading_id": "7d2247b956c44435",
+      "verdict": "待补 hold-pending-support",
+      "support": 0.75,
+      "ratio": 1.0
+    },
+    {
+      "return": "R53",
+      "direction": "falling",
+      "reading_id": "f54e694ff7844605",
+      "verdict": "待补 hold-pending-support",
+      "support": 0.75,
+      "ratio": 1.0
+    },
+    {
+      "return": "R54",
+      "direction": "rising",
+      "reading_id": "9fe800ffcc754e2d",
+      "verdict": "退 reject",
+      "support": 1.0,
+      "ratio": 0.0051
+    },
+    {
+      "return": "R54",
+      "direction": "falling",
+      "reading_id": "0c073b4fc3014114",
+      "verdict": "签收 accept",
+      "support": 1.0,
+      "ratio": 1.0
+    }
+  ],
+  "dwell_sheet_reading": "80d3ef5a9dd24f04"
+}

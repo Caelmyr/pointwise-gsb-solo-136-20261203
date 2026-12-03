@@ -1,0 +1,90 @@
+{
+  "R51": {
+    "rising": {
+      "supported_cells": 4096,
+      "field_cells": 4096,
+      "joint_support_fraction": 1.0,
+      "source_inphase_response": 0.117056,
+      "net_inphase_response": 0.117056,
+      "net_quadrature_abs": 0.0,
+      "inphase_transfer_ratio": 1.0,
+      "verdict": "accept (签收)"
+    },
+    "falling": {
+      "supported_cells": 4096,
+      "field_cells": 4096,
+      "joint_support_fraction": 1.0,
+      "source_inphase_response": 0.117056,
+      "net_inphase_response": 0.0,
+      "net_quadrature_abs": 0.117056,
+      "inphase_transfer_ratio": 0.0,
+      "verdict": "reject (退)"
+    }
+  },
+  "R52": {
+    "rising": {
+      "supported_cells": 4096,
+      "field_cells": 4096,
+      "joint_support_fraction": 1.0,
+      "source_inphase_response": 0.117056,
+      "net_inphase_response": 0.0,
+      "net_quadrature_abs": 0.117056,
+      "inphase_transfer_ratio": 0.0,
+      "verdict": "reject (退)"
+    },
+    "falling": {
+      "supported_cells": 4096,
+      "field_cells": 4096,
+      "joint_support_fraction": 1.0,
+      "source_inphase_response": 0.117056,
+      "net_inphase_response": 0.117056,
+      "net_quadrature_abs": 0.0,
+      "inphase_transfer_ratio": 1.0,
+      "verdict": "accept (签收)"
+    }
+  },
+  "R53": {
+    "rising": {
+      "supported_cells": 3072,
+      "field_cells": 4096,
+      "joint_support_fraction": 0.75,
+      "source_inphase_response": 0.117056,
+      "net_inphase_response": 0.117056,
+      "net_quadrature_abs": 0.0,
+      "inphase_transfer_ratio": 1.0,
+      "verdict": "hold-pending-support (待补)"
+    },
+    "falling": {
+      "supported_cells": 3072,
+      "field_cells": 4096,
+      "joint_support_fraction": 0.75,
+      "source_inphase_response": 0.117056,
+      "net_inphase_response": 0.117056,
+      "net_quadrature_abs": 0.0,
+      "inphase_transfer_ratio": 1.0,
+      "verdict": "hold-pending-support (待补)"
+    }
+  },
+  "R54": {
+    "rising": {
+      "supported_cells": 4096,
+      "field_cells": 4096,
+      "joint_support_fraction": 1.0,
+      "source_inphase_response": 0.117056,
+      "net_inphase_response": 0.000591,
+      "net_quadrature_abs": 0.0,
+      "inphase_transfer_ratio": 0.005051,
+      "verdict": "reject (退)"
+    },
+    "falling": {
+      "supported_cells": 4096,
+      "field_cells": 4096,
+      "joint_support_fraction": 1.0,
+      "source_inphase_response": 0.117056,
+      "net_inphase_response": 0.117056,
+      "net_quadrature_abs": 0.0,
+      "inphase_transfer_ratio": 1.0,
+      "verdict": "accept (签收)"
+    }
+  }
+}

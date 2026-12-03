@@ -1,0 +1,66 @@
+ * Serving Flask app 'app'
+ * Debug mode: off
+[31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:19941
+[33mPress CTRL+C to quit[0m
+127.0.0.1 - - [03/Dec/2026 08:46:30] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 08:47:40] "[35m[1mPOST /api/boards HTTP/1.1[0m" 201 -
+127.0.0.1 - - [03/Dec/2026 08:47:40] "[35m[1mPOST /api/boards/89517feb34b9425b/sources HTTP/1.1[0m" 201 -
+127.0.0.1 - - [03/Dec/2026 08:47:40] "[35m[1mPOST /api/boards/89517feb34b9425b/sources HTTP/1.1[0m" 201 -
+127.0.0.1 - - [03/Dec/2026 08:47:40] "[35m[1mPOST /api/boards/89517feb34b9425b/sources HTTP/1.1[0m" 201 -
+127.0.0.1 - - [03/Dec/2026 08:47:40] "[35m[1mPOST /api/boards/89517feb34b9425b/sources HTTP/1.1[0m" 201 -
+127.0.0.1 - - [03/Dec/2026 08:47:41] "POST /api/boards/89517feb34b9425b/run/edge-target HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 08:47:41] "[35m[1mPOST /api/boards/89517feb34b9425b/readings HTTP/1.1[0m" 201 -
+127.0.0.1 - - [03/Dec/2026 08:47:41] "POST /api/boards/89517feb34b9425b/run/edge-target HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 08:47:41] "[35m[1mPOST /api/boards/89517feb34b9425b/readings HTTP/1.1[0m" 201 -
+127.0.0.1 - - [03/Dec/2026 08:47:52] "GET /api/boards/89517feb34b9425b/readings/121713f787774b33 HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 08:47:52] "GET /api/boards/89517feb34b9425b/readings/7c326d54de044610 HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 08:48:33] "[35m[1mPOST /api/boards/89517feb34b9425b/sources HTTP/1.1[0m" 201 -
+127.0.0.1 - - [03/Dec/2026 08:48:33] "[35m[1mPOST /api/boards/89517feb34b9425b/sources HTTP/1.1[0m" 201 -
+127.0.0.1 - - [03/Dec/2026 08:48:33] "[35m[1mPOST /api/boards/89517feb34b9425b/sources HTTP/1.1[0m" 201 -
+127.0.0.1 - - [03/Dec/2026 08:48:33] "[35m[1mPOST /api/boards/89517feb34b9425b/sources HTTP/1.1[0m" 201 -
+127.0.0.1 - - [03/Dec/2026 08:48:33] "[35m[1mPOST /api/boards/89517feb34b9425b/sources HTTP/1.1[0m" 201 -
+127.0.0.1 - - [03/Dec/2026 08:48:33] "[35m[1mPOST /api/boards/89517feb34b9425b/sources HTTP/1.1[0m" 201 -
+127.0.0.1 - - [03/Dec/2026 08:48:33] "[35m[1mPOST /api/boards/89517feb34b9425b/sources HTTP/1.1[0m" 201 -
+127.0.0.1 - - [03/Dec/2026 08:48:33] "[35m[1mPOST /api/boards/89517feb34b9425b/sources HTTP/1.1[0m" 201 -
+127.0.0.1 - - [03/Dec/2026 08:48:33] "[35m[1mPOST /api/boards/89517feb34b9425b/sources HTTP/1.1[0m" 201 -
+127.0.0.1 - - [03/Dec/2026 08:48:33] "[35m[1mPOST /api/boards/89517feb34b9425b/sources HTTP/1.1[0m" 201 -
+127.0.0.1 - - [03/Dec/2026 08:48:33] "[35m[1mPOST /api/boards/89517feb34b9425b/sources HTTP/1.1[0m" 201 -
+127.0.0.1 - - [03/Dec/2026 08:48:33] "[35m[1mPOST /api/boards/89517feb34b9425b/sources HTTP/1.1[0m" 201 -
+127.0.0.1 - - [03/Dec/2026 08:48:33] "[35m[1mPOST /api/boards/89517feb34b9425b/sources HTTP/1.1[0m" 201 -
+127.0.0.1 - - [03/Dec/2026 08:48:33] "[35m[1mPOST /api/boards/89517feb34b9425b/sources HTTP/1.1[0m" 201 -
+127.0.0.1 - - [03/Dec/2026 08:48:33] "[35m[1mPOST /api/boards/89517feb34b9425b/sources HTTP/1.1[0m" 201 -
+127.0.0.1 - - [03/Dec/2026 08:48:33] "[35m[1mPOST /api/boards/89517feb34b9425b/sources HTTP/1.1[0m" 201 -
+127.0.0.1 - - [03/Dec/2026 08:48:33] "[35m[1mPOST /api/boards/89517feb34b9425b/sources HTTP/1.1[0m" 201 -
+127.0.0.1 - - [03/Dec/2026 08:48:33] "[35m[1mPOST /api/boards/89517feb34b9425b/sources HTTP/1.1[0m" 201 -
+127.0.0.1 - - [03/Dec/2026 08:48:33] "[35m[1mPOST /api/boards/89517feb34b9425b/sources HTTP/1.1[0m" 201 -
+127.0.0.1 - - [03/Dec/2026 08:48:33] "[35m[1mPOST /api/boards/89517feb34b9425b/sources HTTP/1.1[0m" 201 -
+127.0.0.1 - - [03/Dec/2026 08:48:33] "[35m[1mPOST /api/boards/89517feb34b9425b/sources HTTP/1.1[0m" 201 -
+127.0.0.1 - - [03/Dec/2026 08:48:33] "[35m[1mPOST /api/boards/89517feb34b9425b/sources HTTP/1.1[0m" 201 -
+127.0.0.1 - - [03/Dec/2026 08:48:33] "[35m[1mPOST /api/boards/89517feb34b9425b/sources HTTP/1.1[0m" 201 -
+127.0.0.1 - - [03/Dec/2026 08:48:33] "[35m[1mPOST /api/boards/89517feb34b9425b/sources HTTP/1.1[0m" 201 -
+127.0.0.1 - - [03/Dec/2026 08:50:35] "GET /api/boards/89517feb34b9425b HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 08:50:35] "GET /api/boards/89517feb34b9425b/readings/80d3ef5a9dd24f04 HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 08:50:35] "GET /api/boards/89517feb34b9425b/readings/bb858794d73f45cc HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 08:50:35] "GET /api/boards/89517feb34b9425b/readings/bb858794d73f45cc/files/joint-support-map.png HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 08:50:35] "GET /api/boards/89517feb34b9425b/readings/bb858794d73f45cc/files/blank-subtracted-net-fringe.png HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 08:50:35] "GET /api/boards/89517feb34b9425b/readings/121713f787774b33 HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 08:52:00] "GET /api/boards/89517feb34b9425b/readings/7d2247b956c44435 HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 08:54:24] "GET /api/boards/89517feb34b9425b/readings/80d3ef5a9dd24f04 HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 08:54:24] "[31m[1mGET /api/boards/89517feb34b9425b/readings/80d3ef5a9dd24f04/files/dwell-sheet.md HTTP/1.1[0m" 400 -
+127.0.0.1 - - [03/Dec/2026 08:54:54] "GET /api/boards/89517feb34b9425b/readings/80d3ef5a9dd24f04 HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 08:54:54] "[31m[1mGET /api/boards/89517feb34b9425b/readings/80d3ef5a9dd24f04/files/dwell-sheet.md HTTP/1.1[0m" 400 -
+127.0.0.1 - - [03/Dec/2026 08:55:56] "GET /api/boards/89517feb34b9425b/readings/80d3ef5a9dd24f04 HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 08:55:56] "GET /api/boards/89517feb34b9425b/readings/80d3ef5a9dd24f04/files/recheck-verdicts.csv HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 08:55:56] "GET /api/boards/89517feb34b9425b/readings/80d3ef5a9dd24f04/files/dwell-weights-3x3.csv HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 08:55:56] "GET /api/boards/89517feb34b9425b/readings/80d3ef5a9dd24f04/files/dwell-sheet.json HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 08:55:56] "GET /api/boards/89517feb34b9425b/readings/bb858794d73f45cc HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 08:55:56] "GET /api/boards/89517feb34b9425b/readings/dd8dc126eb1c4e17 HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 08:55:56] "GET /api/boards/89517feb34b9425b/readings/3aad5a2795f24f40 HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 08:55:56] "GET /api/boards/89517feb34b9425b/readings/654234a1804e4dce HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 08:55:56] "GET /api/boards/89517feb34b9425b/readings/7d2247b956c44435 HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 08:55:56] "GET /api/boards/89517feb34b9425b/readings/f54e694ff7844605 HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 08:55:56] "GET /api/boards/89517feb34b9425b/readings/9fe800ffcc754e2d HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 08:55:56] "GET /api/boards/89517feb34b9425b/readings/0c073b4fc3014114 HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 08:55:56] "GET /api/boards/89517feb34b9425b HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 08:56:15] "GET /health HTTP/1.1" 200 -

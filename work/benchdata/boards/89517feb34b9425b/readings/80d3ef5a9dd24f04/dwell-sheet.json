@@ -1,0 +1,488 @@
+{
+  "kind": "dwell-sheet",
+  "name": "斜纹装夹驻留单（本次采用：上斜细字 rising）",
+  "fields": {
+    "工卡": "斜纹复验工卡 work-card.md（合成教学原料）",
+    "装夹模型": "3x3 整数原像素微移 (-1..1)^2；中心对称 w(-d)=w(d)；非负；总驻留=1",
+    "证据方程数": 20680,
+    "设计矩阵秩": "3/5（两张原照共定 3 个独立约束，核族留 2 维，加总驻留=1）",
+    "线性模型最大拟合残差_luma": 5.995204332975845e-15,
+    "可行核族顶点_(a,b,c,d,e)": [
+      [
+        0.0,
+        0.1,
+        0.1,
+        0.0,
+        0.3
+      ],
+      [
+        0.0,
+        0.1,
+        0.1,
+        0.3,
+        0.0
+      ],
+      [
+        0.2,
+        0.0,
+        0.0,
+        0.0,
+        0.4
+      ],
+      [
+        0.2,
+        0.0,
+        0.0,
+        0.4,
+        0.0
+      ]
+    ],
+    "参数定义": "a=w(0,0); b=w(±1,0); c=w(0,±1); d=w(-1,-1)=w(1,1); e=w(-1,1)=w(1,-1)",
+    "上斜细字_rising_同相传递上下界": [
+      0.19999999999993268,
+      0.9999999999997775
+    ],
+    "下斜细线_falling_同相传递上下界": [
+      0.19999999999993245,
+      0.9999999999997775
+    ],
+    "两种同设能否同时过0.75": "不能：线性规划证伪（任一可行核都无法让两个方向同时 ≥0.75）",
+    "本次采用方向": "上斜细字 rising (0.125,+0.125)",
+    "未保住方向": "下斜细线 falling (0.125,-0.125)：本装夹下其同相传递仅 0.20，低于 0.75",
+    "采用核_(a,b,c,d,e)": [
+      0.2,
+      0.0,
+      0.0,
+      0.0,
+      0.4
+    ],
+    "采用核_3x3按dy行dx列": [
+      [
+        0.0,
+        0.0,
+        0.4
+      ],
+      [
+        0.0,
+        0.2,
+        0.0
+      ],
+      [
+        0.4,
+        0.0,
+        0.0
+      ]
+    ],
+    "采用核_rising传递": 1.0,
+    "采用核_falling传递": 0.2,
+    "决定依据": "R51-R54 为四次相互独立的教学回件，逐件判定、不跨件平均。两方向在核族中数学对称、保障界相同，取舍看“候选核须同时符合两张原刀口照且方向传递有同板实证”。采用 e-顶点核 (a=.2,e=.4) 精确复现两原照（残差<6e-15），rising 传递=1.00，由 R51 rising 同相=1.0000、正交=0 的满分签收实证背书；同核 falling 仅 0.20，与 R51 falling=0 退件自洽。对称的 d-顶点核保 falling（R52/R54 签收背书），但一套夹具只能取一边，按工卡授权保上斜细字 rising；R53 两方向支持仅 .75 待补，不能用于背书。",
+    "签收线": "同相传递 ≥ 0.75；共同原格支持 < 0.80 待补；支持充分而未过线退",
+    "关联EdgeTarget原读": {
+      "columns": "121713f787774b33",
+      "rows": "7c326d54de044610"
+    },
+    "关联复检单": [
+      "bb858794d73f45cc",
+      "dd8dc126eb1c4e17",
+      "3aad5a2795f24f40",
+      "654234a1804e4dce",
+      "7d2247b956c44435",
+      "f54e694ff7844605",
+      "9fe800ffcc754e2d",
+      "0c073b4fc3014114"
+    ],
+    "回件判定汇总": {
+      "R51": {
+        "rising": "签收 1.0000",
+        "falling": "退 0.0000"
+      },
+      "R52": {
+        "rising": "退 0.0000",
+        "falling": "签收 1.0000"
+      },
+      "R53": {
+        "rising": "待补（支持.75）",
+        "falling": "待补（支持.75）"
+      },
+      "R54": {
+        "rising": "退 0.0051",
+        "falling": "签收 1.0000"
+      }
+    }
+  },
+  "rows": [
+    {
+      "项目": "rising 上斜细字 传递下界",
+      "值": 0.19999999999993268
+    },
+    {
+      "项目": "rising 上斜细字 传递上界",
+      "值": 0.9999999999997775
+    },
+    {
+      "项目": "falling 下斜细线 传递下界",
+      "值": 0.19999999999993245
+    },
+    {
+      "项目": "falling 下斜细线 传递上界",
+      "值": 0.9999999999997775
+    },
+    {
+      "项目": "共同过线(均≥0.75)",
+      "值": "不可行"
+    },
+    {
+      "项目": "本次采用",
+      "值": "rising 上斜细字；采用核 e-顶点 (a=.2,e=.4)"
+    }
+  ],
+  "marks": [],
+  "hints": [
+    "工位照“采用核 3x3”设置九个微移驻留，权重和为 1；只装这一套。",
+    "换印下斜细线须另换装夹；本单已明确本次不保 falling。",
+    "回件复检只在工卡矩形 (24,16,64,64) 的共同有证原格内、扣同次 blank 后计同相分量。"
+  ],
+  "artifacts": [
+    "recheck-verdicts.csv",
+    "dwell-weights-3x3.csv",
+    "dwell-sheet.json"
+  ],
+  "originals": [
+    {
+      "id": "d05895e4e2374446",
+      "name": "columns 实尺目标 (垂直刀口)",
+      "role": "target",
+      "angle": null,
+      "digest": "5a4ff7b540365bcec42cfdf8568c7eeac6d6d498d3255a98cf5bca23c2ad6f3d",
+      "width": 112,
+      "height": 96,
+      "placement": null
+    },
+    {
+      "id": "008122999a10483b",
+      "name": "rows 实尺目标 (水平刀口)",
+      "role": "target",
+      "angle": null,
+      "digest": "d91a165186a0efc68e817f7874b3f50efdfb0f84a4d55f7f4c4371ad666024b7",
+      "width": 112,
+      "height": 96,
+      "placement": null
+    },
+    {
+      "id": "1f76631733564626",
+      "name": "R51 rising source",
+      "role": "scan",
+      "angle": null,
+      "digest": "bbc067ab8478f293826c6856f56bdbb539b4747a8c1cadc65a6f7be5f585884e",
+      "width": 112,
+      "height": 96,
+      "placement": null
+    },
+    {
+      "id": "43ac2eb1ce2f4c54",
+      "name": "R51 rising test",
+      "role": "scan",
+      "angle": null,
+      "digest": "83abe22c131951367b9d69b5555e030e7165532520d4c234cfb846ceaa867eb9",
+      "width": 112,
+      "height": 96,
+      "placement": null
+    },
+    {
+      "id": "ada676d8adc449ca",
+      "name": "R51 rising blank",
+      "role": "scan",
+      "angle": null,
+      "digest": "9e989e7d8460dd0a032ccf9680b51fd354e8c63a743b0f239494facc95f7537c",
+      "width": 112,
+      "height": 96,
+      "placement": null
+    },
+    {
+      "id": "5380878bfe80494b",
+      "name": "R51 falling source",
+      "role": "scan",
+      "angle": null,
+      "digest": "0995c66235fe5c3b10dec2fd6776be0dc2ac1b3e91d6815a9588e3817c752383",
+      "width": 112,
+      "height": 96,
+      "placement": null
+    },
+    {
+      "id": "27454fff13774f4b",
+      "name": "R51 falling test",
+      "role": "scan",
+      "angle": null,
+      "digest": "f48c2113557608479ddf35abca8d1aa6e42a19b445e45cd96f82d67f1e1c5cb7",
+      "width": 112,
+      "height": 96,
+      "placement": null
+    },
+    {
+      "id": "f5c2fba2fb5b483b",
+      "name": "R51 falling blank",
+      "role": "scan",
+      "angle": null,
+      "digest": "3886d1435b55e6ecaf5f1385ffa14823ebaf6499ec68584447bdc2c5d7767570",
+      "width": 112,
+      "height": 96,
+      "placement": null
+    },
+    {
+      "id": "5ee2d22def1a4e55",
+      "name": "R52 rising source",
+      "role": "scan",
+      "angle": null,
+      "digest": "bbc067ab8478f293826c6856f56bdbb539b4747a8c1cadc65a6f7be5f585884e",
+      "width": 112,
+      "height": 96,
+      "placement": null
+    },
+    {
+      "id": "8bf8fa82109e4901",
+      "name": "R52 rising test",
+      "role": "scan",
+      "angle": null,
+      "digest": "83abe22c131951367b9d69b5555e030e7165532520d4c234cfb846ceaa867eb9",
+      "width": 112,
+      "height": 96,
+      "placement": null
+    },
+    {
+      "id": "c7099ee80d404a8b",
+      "name": "R52 rising blank",
+      "role": "scan",
+      "angle": null,
+      "digest": "f41fb5231e4b7d995f34f04b27ae6b95f3f2e7093aee974ce47d4ef1156beea0",
+      "width": 112,
+      "height": 96,
+      "placement": null
+    },
+    {
+      "id": "b878fdcc68e9432f",
+      "name": "R52 falling source",
+      "role": "scan",
+      "angle": null,
+      "digest": "0995c66235fe5c3b10dec2fd6776be0dc2ac1b3e91d6815a9588e3817c752383",
+      "width": 112,
+      "height": 96,
+      "placement": null
+    },
+    {
+      "id": "c8b6d5aac982480c",
+      "name": "R52 falling test",
+      "role": "scan",
+      "angle": null,
+      "digest": "f48c2113557608479ddf35abca8d1aa6e42a19b445e45cd96f82d67f1e1c5cb7",
+      "width": 112,
+      "height": 96,
+      "placement": null
+    },
+    {
+      "id": "78daa5c780d64d02",
+      "name": "R52 falling blank",
+      "role": "scan",
+      "angle": null,
+      "digest": "3da3aefb00287a0f46cde3c33ce0157bacc08b01af94929b26ee6a78f390e3fe",
+      "width": 112,
+      "height": 96,
+      "placement": null
+    },
+    {
+      "id": "7c427c5000504937",
+      "name": "R53 rising source",
+      "role": "scan",
+      "angle": null,
+      "digest": "bbc067ab8478f293826c6856f56bdbb539b4747a8c1cadc65a6f7be5f585884e",
+      "width": 112,
+      "height": 96,
+      "placement": null
+    },
+    {
+      "id": "4f306084470a4ef0",
+      "name": "R53 rising test",
+      "role": "scan",
+      "angle": null,
+      "digest": "163393afceb27cf25057ab42c31a9c57b435a18b2f5d5cd97510d58f05384254",
+      "width": 112,
+      "height": 96,
+      "placement": null
+    },
+    {
+      "id": "3aa23f50c03641ae",
+      "name": "R53 rising blank",
+      "role": "scan",
+      "angle": null,
+      "digest": "43845c87075a052837bc9fb258b1e28dcd1de3d1700e8e4756f0fcb852e4a746",
+      "width": 112,
+      "height": 96,
+      "placement": null
+    },
+    {
+      "id": "40a7d3e8ce7f4e6b",
+      "name": "R53 falling source",
+      "role": "scan",
+      "angle": null,
+      "digest": "0995c66235fe5c3b10dec2fd6776be0dc2ac1b3e91d6815a9588e3817c752383",
+      "width": 112,
+      "height": 96,
+      "placement": null
+    },
+    {
+      "id": "e47a0ba45193449e",
+      "name": "R53 falling test",
+      "role": "scan",
+      "angle": null,
+      "digest": "b6367407a506170a1f6ae107b45cbfe550b216a707f6a4a4b33c4c2fa217238f",
+      "width": 112,
+      "height": 96,
+      "placement": null
+    },
+    {
+      "id": "7e04a470a7174223",
+      "name": "R53 falling blank",
+      "role": "scan",
+      "angle": null,
+      "digest": "88df5bf2fd78360175ffd8fb1ba5b4039fc067ea81426cb97475b506a3e34b99",
+      "width": 112,
+      "height": 96,
+      "placement": null
+    },
+    {
+      "id": "7c6f266648434237",
+      "name": "R54 rising source",
+      "role": "scan",
+      "angle": null,
+      "digest": "bbc067ab8478f293826c6856f56bdbb539b4747a8c1cadc65a6f7be5f585884e",
+      "width": 112,
+      "height": 96,
+      "placement": null
+    },
+    {
+      "id": "6f7c1c8b37834979",
+      "name": "R54 rising test",
+      "role": "scan",
+      "angle": null,
+      "digest": "83abe22c131951367b9d69b5555e030e7165532520d4c234cfb846ceaa867eb9",
+      "width": 112,
+      "height": 96,
+      "placement": null
+    },
+    {
+      "id": "a93fc28b053a4d08",
+      "name": "R54 rising blank",
+      "role": "scan",
+      "angle": null,
+      "digest": "1052d8f1e53d4818430f66de525e55747beed65f2d8e685553ab4e6850799673",
+      "width": 112,
+      "height": 96,
+      "placement": null
+    },
+    {
+      "id": "a3d0b1fa7fbd4e1c",
+      "name": "R54 falling source",
+      "role": "scan",
+      "angle": null,
+      "digest": "0995c66235fe5c3b10dec2fd6776be0dc2ac1b3e91d6815a9588e3817c752383",
+      "width": 112,
+      "height": 96,
+      "placement": null
+    },
+    {
+      "id": "a796d31ee26f4cbc",
+      "name": "R54 falling test",
+      "role": "scan",
+      "angle": null,
+      "digest": "f48c2113557608479ddf35abca8d1aa6e42a19b445e45cd96f82d67f1e1c5cb7",
+      "width": 112,
+      "height": 96,
+      "placement": null
+    },
+    {
+      "id": "2deb412f6e844f47",
+      "name": "R54 falling blank",
+      "role": "scan",
+      "angle": null,
+      "digest": "3da3aefb00287a0f46cde3c33ce0157bacc08b01af94929b26ee6a78f390e3fe",
+      "width": 112,
+      "height": 96,
+      "placement": null
+    },
+    {
+      "id": "d6184008410f46d7",
+      "name": "columns 方向原照",
+      "role": "photo",
+      "angle": 0.0,
+      "digest": "4e3e2f651cc0f4649248693f03b6f1e6d46fab718046a3fea7c609535ff57d6f",
+      "width": 112,
+      "height": 96,
+      "placement": null
+    },
+    {
+      "id": "033bcbc69d8c4d0e",
+      "name": "rows 方向原照",
+      "role": "photo",
+      "angle": 0.0,
+      "digest": "cfa1f8548fde2c1050e17e4f76d26fa373013bb5f59c34bf02ce28e54b74c8ec",
+      "width": 112,
+      "height": 96,
+      "placement": null
+    }
+  ],
+  "scope": {
+    "intake_originals": {
+      "cross-columns-target.png": "d05895e4e2374446",
+      "cross-columns-capture.png": "d6184008410f46d7",
+      "cross-rows-target.png": "008122999a10483b",
+      "cross-rows-capture.png": "033bcbc69d8c4d0e"
+    },
+    "return_originals": {
+      "R51": {
+        "rising-source": "1f76631733564626",
+        "rising-test": "43ac2eb1ce2f4c54",
+        "rising-blank": "ada676d8adc449ca",
+        "falling-source": "5380878bfe80494b",
+        "falling-test": "27454fff13774f4b",
+        "falling-blank": "f5c2fba2fb5b483b"
+      },
+      "R52": {
+        "rising-source": "5ee2d22def1a4e55",
+        "rising-test": "8bf8fa82109e4901",
+        "rising-blank": "c7099ee80d404a8b",
+        "falling-source": "b878fdcc68e9432f",
+        "falling-test": "c8b6d5aac982480c",
+        "falling-blank": "78daa5c780d64d02"
+      },
+      "R53": {
+        "rising-source": "7c427c5000504937",
+        "rising-test": "4f306084470a4ef0",
+        "rising-blank": "3aa23f50c03641ae",
+        "falling-source": "40a7d3e8ce7f4e6b",
+        "falling-test": "e47a0ba45193449e",
+        "falling-blank": "7e04a470a7174223"
+      },
+      "R54": {
+        "rising-source": "7c6f266648434237",
+        "rising-test": "6f7c1c8b37834979",
+        "rising-blank": "a93fc28b053a4d08",
+        "falling-source": "a3d0b1fa7fbd4e1c",
+        "falling-test": "a796d31ee26f4cbc",
+        "falling-blank": "2deb412f6e844f47"
+      }
+    },
+    "edge_readings": {
+      "columns": "121713f787774b33",
+      "rows": "7c326d54de044610"
+    },
+    "recheck_readings": [
+      "bb858794d73f45cc",
+      "dd8dc126eb1c4e17",
+      "3aad5a2795f24f40",
+      "654234a1804e4dce",
+      "7d2247b956c44435",
+      "f54e694ff7844605",
+      "9fe800ffcc754e2d",
+      "0c073b4fc3014114"
+    ]
+  }
+}
